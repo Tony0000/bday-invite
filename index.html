@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f1e6fb">
+  <title>Convite: 87 anos da Ivete Lopes</title>
+  <meta property="og:title" content="Convite: 87 anos da Ivete Lopes">
+  <meta property="og:description" content="Escreva o nome do convidado e envie o convite pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tony0000.github.io/bday-invite/">
+  <meta property="og:image" content="https://tony0000.github.io/bday-invite/previa.png">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main>
+    <div class="campo">
+      <label for="nome">Nome do convidado</label>
+      <input id="nome" type="text" maxlength="60" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="Ex.: Maria e João">
+    </div>
+    <canvas id="convite" width="1080" height="1920" role="img" aria-label="Convite"></canvas>
+    <div class="acao">
+      <button id="compartilhar" type="button" disabled>Compartilhar</button>
+      <p id="aviso" role="status"></p>
+    </div>
+  </main>
+</body>
+</html>

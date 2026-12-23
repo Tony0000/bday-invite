@@ -1,0 +1,62 @@
+@font-face {
+  font-family: 'Lilita One';
+  src: url('fontes/lilita-one.woff2') format('woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: Nunito;
+  src: url('fontes/nunito-800.woff2') format('woff2');
+  font-weight: 800;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  background: #f1e6fb;
+  color: #3d1466;
+  font: 800 1rem/1.35 Nunito, 'Trebuchet MS', sans-serif;
+}
+
+main {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 12px;
+  justify-items: center;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 560px;
+  padding: 12px 16px max(10px, env(safe-area-inset-bottom));
+}
+
+.campo, .acao { width: 100%; max-width: 420px; }
+
+label { display: block; margin-bottom: 4px; }
+
+input, button {
+  width: 100%;
+  min-height: 50px;
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 1.125rem;
+}
+
+input { padding: 0 14px; border: 2px solid #3d1466; background: #fff; color: #3d1466; }
+input::placeholder { color: #75658a; opacity: 1; }
+
+canvas {
+  display: block;
+  height: 100%;
+  max-width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: contain;
+  border-radius: 14px;
+}
+
+button { background: #c4175c; color: #fff; cursor: pointer; }
+button:disabled { background: #d3c3e2; color: #5b3a80; cursor: not-allowed; }
+button:not(:disabled):active { background: #9e0f48; }
+
+:focus-visible { outline: 3px solid #7b3fc4; outline-offset: 3px; }
+
+#aviso { min-height: 1.35em; margin-top: 4px; font-size: 0.875rem; text-align: center; }
